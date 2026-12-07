@@ -28,6 +28,11 @@ sentence the verifier matched, checked word for word in code:
 
 ![A claim's Sources pop-up showing the verified quote](docs/images/sources_popup.png)
 
+Signing in, opening an earlier report from History (each claim with its verdict and
+Sources button), then the Usage page. Recorded on 7 Dec 2026 from the system running locally with `stack up --ui` ([uv-ai-stack](https://github.com/Utsav0706/uv-ai-stack)).
+
+![Scout's web app: History, a stored report with cited claims, and Usage](docs/images/scout_tour.gif)
+
 ## Architecture
 
 ```mermaid
